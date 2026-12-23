@@ -188,6 +188,7 @@ The `PBXShellScriptBuildPhase` object has the same shape as React Native's, with
 ```
 
 The marker is the phase name `Create HotCodePush binary`.
+The phase stops with an error while the build setting `ENABLE_USER_SCRIPT_SANDBOXING` is `YES`, which `npx cap migrate` to Capacitor 9 sets. Set it to `NO` in the build settings of the app target.
 An earlier `init` may have added a `hotcodepush.json` file reference to the Xcode project; the current CLI removes it, since the build step writes the file into the app. Removing it by hand is optional.
 
 ### The native projects
